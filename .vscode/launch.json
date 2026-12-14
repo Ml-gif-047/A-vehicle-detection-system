@@ -1,0 +1,14 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Run Vehicle Detection (app.py)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}\\Vehicle_detection-main\\app.py",
+      "cwd": "${workspaceFolder}\\Vehicle_detection-main",
+      "console": "integratedTerminal",
+      "python": "${workspaceFolder}\\Vehicle_detection-main\\.venv\\Scripts\\python.exe"
+    }
+  ]
+}

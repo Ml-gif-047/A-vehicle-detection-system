@@ -1,0 +1,8 @@
+# Ignore dataset folder
+Dataset/
+
+# Ignore YOLO runs
+runs/
+
+# Ignore virtual environment
+venv/
